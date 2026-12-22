@@ -1,128 +1,165 @@
+<div align="center">
+
+<br />
+
 # 🚇 Kymlinge Station
 
-**Kymlinge Station** is a first-person browser horror game built during a hackathon (November 2026). You fall asleep on the last night train in Stockholm, the train crashes, and you wake up in Kymlinge, the metro station that never opened. Something long dead walks the platforms, and it only moves when you are not looking at it. Find the emergency exit (nödutgång) before it reaches you.
+### _A first-person horror game in the Stockholm metro_
 
-The live project is available on [Netlify](https://kymlinge-station.netlify.app/)
+<br />
+
+![Three.js](https://img.shields.io/badge/Three.js-3D-0B2B1A?style=flat-square&logo=threedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-0B2B1A?style=flat-square&logo=javascript&logoColor=white)
+![Web Audio](https://img.shields.io/badge/Web%20Audio-API-1F7A45?style=flat-square)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-Voices-1F7A45?style=flat-square&logo=elevenlabs&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-Deployed-0B2B1A?style=flat-square&logo=netlify&logoColor=white)
+
+<br />
+
+> You fall asleep on the last night train in Stockholm, the train crashes, and you wake up in
+> Kymlinge, the metro station that never opened. Something walks the platforms, and
+> **it only moves when you are not looking at it.**
+
+<br />
+
+🌐 **Play it here →** [kymlinge-station.netlify.app](https://kymlinge-station.netlify.app/)
+
+<br />
+
+🏆 _**1st place** at Make One Step: Game Hackathon No. 01, Stockholm, November 2026._
+
+<br />
+
+![Kymlinge Station poster](assets/kymlinge-station-poster.jpg)
+
+<br />
+
+</div>
 
 ---
 
-## 🔗 Demo
+## ✨ Features
 
-Play it here: [Kymlinge Station Live Demo](https://kymlinge-station.netlify.app/)
-
-Best on a computer, with keyboard and mouse, and the sound on 🎧
+- **🚆 Cinematic opening** — an empty night train, Stockholm through the windows, then a crash
+- **👁️ Don’t look away** — the creature freezes while you look and moves when you look away or blink
+- **😣 Eye strain** — your eyes get tired and force you to blink
+- **🗺️ Maze of tunnels** — green nödutgång signs show the way out; shortcuts are faster but riskier
+- **🗣️ The hero speaks** — voice lines and breathing get more frightened when it is close
+- **❤️ Heartbeat** — always beating, and racing when the creature is near
+- **🥐 Loot** — kanelbullar (+2), kardemummabullar (+5) and a golden Dalahäst (+50 and an extra sprint)
+- **🌅 Two endings** — escape at sunrise, or go back in with an axe (+100)
+- **🎚️ Easy and Medium** — high scores and ranks are saved in the browser
 
 ---
 
-## 📸 Screenshot
+## 📸 Screenshots
 
-<p align="center">
-  <a href="https://kymlinge-station.netlify.app/"><img src="assets/kymlinge-station-poster.jpg" alt="Kymlinge Station poster: don't blink..." width="600"></a>
-</p>
-
-| The night train | Waking up in Kymlinge |
-| --- | --- |
+| The night train                                                        | Waking up in Kymlinge                                                     |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | ![The night train before the crash](assets/screenshot-night-train.jpg) | ![The wrecked train and the Kymlinge sign](assets/screenshot-station.jpg) |
 
 ---
 
-## 🚀 Features
+## 🧰 Tools & Tech Stack
 
-- 🚆 **Cinematic opening:** An empty night train from Slussen towards T-Centralen, Stockholm at night through the windows, then strange walls outside, shaking, and a crash.
-- 👁️ **Don't look away:** The creature freezes while you look at it and moves the moment you look away, blink or read a sign.
-- 😣 **Eye strain:** Your eyes get tired while they are open and force you to blink.
-- 🗺️ **Maze of tunnels:** Green nödutgång signs show the official way out; secret shortcuts (some marked GENVÄG) are faster but riskier.
-- 🗣️ **The hero speaks:** Voice lines, whispers and real breathing that get more frightened the closer it is.
-- ❤️ **Heartbeat:** Always beating, and racing when the creature is near.
-- 🥐 **Loot:** Kanelbullar (+2), rare kardemummabullar (+5) and a golden Dalahäst (+50 and an extra sprint).
-- 🌅 **Two endings:** Escape at sunrise and walk away into Stockholm, or go back in with an axe to destroy it (+100).
-- 🎚️ **Easy and Medium modes:** High scores and ranks are saved in the browser.
-- 🩸 **Atmosphere:** Horror graffiti, blood pools and footprints, handprints on the walls, puddles that reflect the lights, flickering lamps and a wrecked old Stockholm train.
+| Layer        | Tools                                                |
+| ------------ | ---------------------------------------------------- |
+| **3D**       | Three.js with bloom and film grain                   |
+| **Logic**    | JavaScript, no framework and no build step           |
+| **Sound**    | Web Audio API: footsteps, echo, heartbeat, music mix |
+| **Voice**    | ElevenLabs                                           |
+| **Graphics** | HTML Canvas for signs, posters and textures          |
+| **Models**   | GLTF, passengers from Microsoft Rocketbox (MIT)      |
+| **Hosting**  | Netlify, previews in Lovable                         |
+
+---
+
+## 📁 Project Structure
+
+```
+Kymlinge-station-hakathon/
+├── netlify.toml               # Publishes kymlinge-station/
+├── assets/                    # Poster and screenshots
+└── kymlinge-station/          # The game
+    ├── index.html             # Scenes, rules, sound and UI
+    ├── game-blood-rules.js    # Blood pools and footprints
+    ├── wraith*.glb            # The creature: idle, walk, run
+    ├── audio/                 # Voice lines and breathing
+    ├── graffiti/              # Graffiti and handprints
+    ├── models/metro/          # Stockholm backdrop and passenger
+    └── vendor/                # Three.js and other libraries
+```
+
+---
+
+## 🚀 Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/KausarShangareeva/Kymlinge-station-hakathon.git
+cd Kymlinge-station-hakathon
+```
+
+**2. Start a local server**
+
+```bash
+npx http-server kymlinge-station
+```
+
+Open the address shown in the terminal. Best on a computer, with the sound on 🎧
+
+Add `?demo` to the address to watch an autopilot play. More about the rules: [`kymlinge-station/README.md`](kymlinge-station/README.md)
 
 ---
 
 ## 🎮 Controls
 
-| Key | Action |
-| --- | --- |
-| **W A S D** or **arrow keys** | Move and turn |
-| Drag the view | Look around |
-| **Space** (hold) | Close your eyes (blink) |
-| **Shift** | Sprint (3 seconds, once per run) |
-| **F** | Full screen |
-| **Space** in the intro | Skip the train ride |
-
-Add `?demo` to the address to watch an autopilot play a run.
-
----
-
-## 🧰 Tech Stack / What We Built With
-
-- **Three.js** for the 3D world, models, lights and post-processing (bloom, film grain)
-- **JavaScript (ES5/ES6)** for all game logic, without a framework or build step
-- **Web Audio API** for footsteps with echo, heartbeat, train sounds and the music mix
-- **HTML Canvas** for signs, graffiti, posters and textures drawn in code
-- **GLTF models** for the creature and the train passenger ([Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT)
-- **ElevenLabs** for the hero's voice and breathing
-- **Netlify** for hosting, **Lovable** for previews
+| Key                    | Action                             |
+| ---------------------- | ---------------------------------- |
+| **W A S D** or arrows  | Move and turn                      |
+| Drag the view          | Look around                        |
+| **Space** (hold)       | Close your eyes                    |
+| **Shift**              | Sprint for 3 seconds, once per run |
+| **F**                  | Full screen                        |
+| **Space** in the intro | Skip the train ride                |
 
 ---
 
 ## 🧠 How It Works
 
-1. **Opening:** The night train is its own small 3D scene with a timed script: walk in, doors close, look around, jolt, crash, black.
-2. **Wake up:** You come to on the floor of Kymlinge next to the wrecked car, and the station maze is built for the run.
-3. **Line of sight:** Every frame the game checks whether the creature is in view and not hidden by a wall. If it is not, it moves towards you along the tunnels.
-4. **Blinking:** Eye strain rises while your eyes are open. At 100 you are forced to blink, and that is when it gets closer.
-5. **Sound as a warning:** Breathing, heartbeat and the hero's lines change with the distance to the creature.
-6. **Escape:** Reach the exit to finish the run, get your score, then choose to leave or go back and fight.
-
----
-
-## 📂 File Structure
-
-```
-📂 /
-├── README.md
-├── netlify.toml               ← Netlify settings (publishes kymlinge-station/)
-├── 📂 assets/                 ← poster and screenshots for this README
-└── 📂 kymlinge-station/       ← the game
-    ├── index.html             ← the whole game: scenes, rules, sound, UI
-    ├── game-blood-rules.js    ← blood pools and footprints
-    ├── wraith*.glb            ← the creature (idle, walk, run)
-    ├── kymlinge-music.mp3
-    ├── kymlinge-jumpscare.mp3
-    ├── 📂 audio/              ← the hero's voice lines and breaths
-    ├── 📂 graffiti/           ← horror graffiti and handprints
-    ├── 📂 models/metro/       ← Stockholm backdrop, passenger, credits
-    └── 📂 vendor/             ← Three.js and other libraries
-```
-
-More about the rules and the opening: [`kymlinge-station/README.md`](kymlinge-station/README.md)
+1. **Opening** — the night train is its own small 3D scene with a timed script
+2. **Wake up** — the station maze is built for this run
+3. **Line of sight** — every frame the game checks if you can see the creature; if not, it moves closer
+4. **Blinking** — at 100 eye strain you must blink, and that is when it gets nearer
+5. **Sound as a warning** — breathing, heartbeat and voice change with the distance
+6. **Escape** — reach the exit, get your score, then leave or go back and fight
 
 ---
 
 ## 📝 What We Learned
 
-- Building a full 3D game in the browser with Three.js and no build tools
-- Making fear with game rules: line of sight, blinking and eye strain
-- Scripting a cinematic intro with camera moves, lights and timed sound
-- Designing horror sound with the Web Audio API and generated voice
-- Working as a team on one repository: branches, merges and conflicts
-- Deploying a static game to Netlify and keeping it in sync with Lovable
+- Building a full 3D game in the browser without build tools
+- Making fear with rules: line of sight, blinking and eye strain
+- Scripting a cinematic intro with camera, light and timed sound
+- Working as a team in one repository: branches, merges and conflicts
 
 ---
 
 ## 🙏 Credits
 
 - Stockholm night photo by John Samuel, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-- Passenger model from the Microsoft Rocketbox Avatar Library (MIT)
+- Passenger model from the [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) Avatar Library (MIT)
 - Hero voice made with ElevenLabs
 
-Full details in [`kymlinge-station/models/metro/CREDITS.md`](kymlinge-station/models/metro/CREDITS.md).
+Full details: [`kymlinge-station/models/metro/CREDITS.md`](kymlinge-station/models/metro/CREDITS.md). Free to use for education; third-party assets keep their own licences.
 
 ---
 
-## 📄 License
+<div align="center">
 
-This project is free to use for educational purposes. Third-party assets keep their own licences (see Credits).
+<br />
+
+Don’t blink 👁️
+
+</div>
