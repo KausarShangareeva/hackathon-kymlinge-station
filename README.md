@@ -77,7 +77,7 @@
 ## 📁 Project Structure
 
 ```
-Kymlinge-station-hakathon/
+hackathon-kymlinge-station/
 ├── netlify.toml               # Publishes kymlinge-station/
 ├── assets/                    # Poster and screenshots
 └── kymlinge-station/          # The game
@@ -97,8 +97,8 @@ Kymlinge-station-hakathon/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/Kymlinge-station-hakathon.git
-cd Kymlinge-station-hakathon
+git clone https://github.com/KausarShangareeva/hackathon-kymlinge-station.git
+cd hackathon-kymlinge-station
 ```
 
 **2. Start a local server**
